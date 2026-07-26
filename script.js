@@ -85,11 +85,6 @@ startBtn.addEventListener("click",function(){
 
     welcome.classList.add("fadeOut");
 
-    if(bgMusic){
-
-        bgMusic.play();
-
-    }
 
     setTimeout(function(){
 
@@ -241,12 +236,6 @@ function startFireworks(){
 
 }
 
-
-if(bgMusic){
-
-    bgMusic.volume = 0.4;
-
-}
 
 
 
